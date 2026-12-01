@@ -1,7 +1,7 @@
-# Proyecto MLOps – Semana 2: Pipeline automatizado y calidad de datos
+# Proyecto MLOps –
 
 **Seminario de Grado A2** – Calidad, integración y gobernanza de datos en un entorno distribuido.
-**Autor:** Cesar Andres Perez Tierradentro · **Fecha:** 01/11/2026
+**Autor:** Cesar Andres Perez Tierradentro · **Fecha:** 01/12/2026
 
 Pipeline reproducible que valida datos de entrada (sin librerías externas), ejecuta pruebas y entrena un
 `RandomForestClassifier` sobre el dataset **Iris**, registrando todo en **MLflow**. Todo se ejecuta con **un solo comando**.
