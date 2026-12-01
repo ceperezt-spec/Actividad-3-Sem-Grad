@@ -1,10 +1,9 @@
 """
 SEMINARIO DE GRADO A2
-Act 1- Calidad, integración y gobernanza de datos en un entorno distribuido.
-Act 2 - Estandarización de Pipelines y Control de Calidad de Datos
+Calidad, integración y gobernanza de datos en un entorno distribuido.
 Hecho por :
 Cesar Andres Perez Tierradentro
-25/11/2026
+01/11/2026
 """
 import argparse
 import os

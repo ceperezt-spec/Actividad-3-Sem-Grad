@@ -1,0 +1,1 @@
+Las capturas de pantalla y api_tests.json van aquí.

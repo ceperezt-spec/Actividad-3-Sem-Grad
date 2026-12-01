@@ -4,3 +4,5 @@ __pycache__/
 venv/
 mlruns/
 *.pyc
+.env
+evidencias/*.png

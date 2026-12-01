@@ -1,0 +1,306 @@
+[
+  {
+    "test": "GET /health",
+    "status": 200,
+    "ms": 56.7,
+    "response": {
+      "status": "online",
+      "model_loaded": true,
+      "model_version": "iris_rf_7835b41e",
+      "uptime_seconds": 200.6,
+      "error": null
+    }
+  },
+  {
+    "test": "GET /model-info",
+    "status": 200,
+    "ms": 6.0,
+    "response": {
+      "run_id": "7835b41e9e124874a8ab509067265638",
+      "model_version": "iris_rf_7835b41e",
+      "accuracy": 1.0,
+      "training_date": "2026-12-01T21:15:52.847000+00:00",
+      "metrics": {
+        "train_accuracy": 1.0,
+        "accuracy": 1.0,
+        "gap": 0.0,
+        "cv_mean": 0.9666666666666668,
+        "cv_std": 0.02108185106778919
+      },
+      "params": {
+        "n_estimators": "100",
+        "max_depth": "None",
+        "random_state": "42"
+      },
+      "experiment": "Proyecto_Final_Grado",
+      "mlflow_tracking_uri": "http://mlflow:5000",
+      "mlflow_version": "3.17.2",
+      "contract_version": "1.0.0"
+    }
+  },
+  {
+    "test": "1 válida - setosa típica",
+    "request": {
+      "sepal_length_cm": 5.1,
+      "sepal_width_cm": 3.5,
+      "petal_length_cm": 1.4,
+      "petal_width_cm": 0.2
+    },
+    "status": 200,
+    "ms": 60.0,
+    "response": {
+      "prediction": "setosa",
+      "class_id": 0,
+      "probabilities": {
+        "setosa": 1.0,
+        "versicolor": 0.0,
+        "virginica": 0.0
+      },
+      "model_run_id": "7835b41e9e124874a8ab509067265638",
+      "model_version": "iris_rf_7835b41e",
+      "request_id": "951170fc-184e-4b1d-9554-53f2904cb647",
+      "latency_ms": 50.056
+    }
+  },
+  {
+    "test": "2 válida - versicolor típica",
+    "request": {
+      "sepal_length_cm": 6.4,
+      "sepal_width_cm": 3.2,
+      "petal_length_cm": 4.5,
+      "petal_width_cm": 1.5
+    },
+    "status": 200,
+    "ms": 31.3,
+    "response": {
+      "prediction": "versicolor",
+      "class_id": 1,
+      "probabilities": {
+        "setosa": 0.0,
+        "versicolor": 1.0,
+        "virginica": 0.0
+      },
+      "model_run_id": "7835b41e9e124874a8ab509067265638",
+      "model_version": "iris_rf_7835b41e",
+      "request_id": "1ecfd3bb-c5ae-48a1-bf01-1253a72c6db9",
+      "latency_ms": 24.322
+    }
+  },
+  {
+    "test": "3 válida - virginica típica",
+    "request": {
+      "sepal_length_cm": 6.3,
+      "sepal_width_cm": 3.3,
+      "petal_length_cm": 6.0,
+      "petal_width_cm": 2.5
+    },
+    "status": 200,
+    "ms": 32.7,
+    "response": {
+      "prediction": "virginica",
+      "class_id": 2,
+      "probabilities": {
+        "setosa": 0.0,
+        "versicolor": 0.0,
+        "virginica": 1.0
+      },
+      "model_run_id": "7835b41e9e124874a8ab509067265638",
+      "model_version": "iris_rf_7835b41e",
+      "request_id": "1f5e7364-f204-4aac-bf88-f17ae5aa11d6",
+      "latency_ms": 25.351
+    }
+  },
+  {
+    "test": "4 válida - valores enteros",
+    "request": {
+      "sepal_length_cm": 6,
+      "sepal_width_cm": 3,
+      "petal_length_cm": 4,
+      "petal_width_cm": 1
+    },
+    "status": 200,
+    "ms": 30.3,
+    "response": {
+      "prediction": "versicolor",
+      "class_id": 1,
+      "probabilities": {
+        "setosa": 0.0,
+        "versicolor": 1.0,
+        "virginica": 0.0
+      },
+      "model_run_id": "7835b41e9e124874a8ab509067265638",
+      "model_version": "iris_rf_7835b41e",
+      "request_id": "d25067e6-5e3d-49b2-864d-38160d23f153",
+      "latency_ms": 24.173
+    }
+  },
+  {
+    "test": "5 válida - límites del rango",
+    "request": {
+      "sepal_length_cm": 4.0,
+      "sepal_width_cm": 1.5,
+      "petal_length_cm": 0.5,
+      "petal_width_cm": 0.0
+    },
+    "status": 200,
+    "ms": 32.0,
+    "response": {
+      "prediction": "setosa",
+      "class_id": 0,
+      "probabilities": {
+        "setosa": 0.99,
+        "versicolor": 0.01,
+        "virginica": 0.0
+      },
+      "model_run_id": "7835b41e9e124874a8ab509067265638",
+      "model_version": "iris_rf_7835b41e",
+      "request_id": "1d04cd26-1a89-44a7-a537-822ab0ec1b91",
+      "latency_ms": 25.096
+    }
+  },
+  {
+    "test": "6 INVÁLIDA - valor nulo",
+    "request": {
+      "sepal_length_cm": 5.1,
+      "sepal_width_cm": null,
+      "petal_length_cm": 1.4,
+      "petal_width_cm": 0.2
+    },
+    "status": 422,
+    "ms": 6.9,
+    "response": {
+      "detail": [
+        {
+          "type": "float_type",
+          "loc": [
+            "body",
+            "sepal_width_cm"
+          ],
+          "msg": "Input should be a valid number",
+          "input": null
+        }
+      ]
+    }
+  },
+  {
+    "test": "7 INVÁLIDA - fuera de rango",
+    "request": {
+      "sepal_length_cm": 5.1,
+      "sepal_width_cm": 3.5,
+      "petal_length_cm": 99.0,
+      "petal_width_cm": 0.2
+    },
+    "status": 422,
+    "ms": 6.2,
+    "response": {
+      "detail": [
+        {
+          "type": "less_than_equal",
+          "loc": [
+            "body",
+            "petal_length_cm"
+          ],
+          "msg": "Input should be less than or equal to 7.5",
+          "input": 99.0,
+          "ctx": {
+            "le": 7.5
+          }
+        }
+      ]
+    }
+  },
+  {
+    "test": "8 INVÁLIDA - tipo texto",
+    "request": {
+      "sepal_length_cm": "cinco punto uno",
+      "sepal_width_cm": 3.5,
+      "petal_length_cm": 1.4,
+      "petal_width_cm": 0.2
+    },
+    "status": 422,
+    "ms": 5.9,
+    "response": {
+      "detail": [
+        {
+          "type": "float_type",
+          "loc": [
+            "body",
+            "sepal_length_cm"
+          ],
+          "msg": "Input should be a valid number",
+          "input": "cinco punto uno"
+        }
+      ]
+    }
+  },
+  {
+    "test": "9 INVÁLIDA - campo extra",
+    "request": {
+      "sepal_length_cm": 5.1,
+      "sepal_width_cm": 3.5,
+      "petal_length_cm": 1.4,
+      "petal_width_cm": 0.2,
+      "color": "azul"
+    },
+    "status": 422,
+    "ms": 6.0,
+    "response": {
+      "detail": [
+        {
+          "type": "extra_forbidden",
+          "loc": [
+            "body",
+            "color"
+          ],
+          "msg": "Extra inputs are not permitted",
+          "input": "azul"
+        }
+      ]
+    }
+  },
+  {
+    "test": "10 INVÁLIDA - campo faltante",
+    "request": {
+      "sepal_length_cm": 5.1
+    },
+    "status": 422,
+    "ms": 8.3,
+    "response": {
+      "detail": [
+        {
+          "type": "missing",
+          "loc": [
+            "body",
+            "sepal_width_cm"
+          ],
+          "msg": "Field required",
+          "input": {
+            "sepal_length_cm": 5.1
+          }
+        },
+        {
+          "type": "missing",
+          "loc": [
+            "body",
+            "petal_length_cm"
+          ],
+          "msg": "Field required",
+          "input": {
+            "sepal_length_cm": 5.1
+          }
+        },
+        {
+          "type": "missing",
+          "loc": [
+            "body",
+            "petal_width_cm"
+          ],
+          "msg": "Field required",
+          "input": {
+            "sepal_length_cm": 5.1
+          }
+        }
+      ]
+    }
+  }
+]
